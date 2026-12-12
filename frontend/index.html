@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore a student social media impact classification using a trained machine learning model.">
+  <title>Social Media Impact Predictor</title>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Social Media Impact Predictor</h1>
+      <p>Enter a student profile to estimate its overall social media impact category.</p>
+    </header>
+    <div class="layout">
+      <form id="profile">
+        <div id="fields"></div>
+        <button disabled type="submit">Predict impact</button>
+        <p id="status" role="status"></p>
+      </form>
+      <aside aria-labelledby="result-title">
+        <h2 id="result-title">Prediction</h2>
+        <div id="result" aria-live="polite">Submit a profile to see the predicted category.</div>
+        <p class="note">For educational use. The model estimates a dataset label from the values entered.</p>
+      </aside>
+    </div>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
