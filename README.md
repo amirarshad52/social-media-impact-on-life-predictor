@@ -6,6 +6,10 @@ A machine learning web app that predicts whether the overall social media impact
 | --- | --- | ---: | ---: |
 | 4,500 student records | Gradient Boosting | 97.33% | 93.53% |
 
+## App Preview
+
+![Social Media Impact Predictor showing a sample prediction](web_page_image.png)
+
 ## What the app does
 
 - Collects student profile, social media usage, and sleep and wellbeing inputs.
