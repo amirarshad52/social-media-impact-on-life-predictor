@@ -149,5 +149,4 @@ The model estimates a label from the supplied dataset for educational use. Its t
 ## Contributors
 
 - [Aamir Arshad on LinkedIn](https://www.linkedin.com/in/aamir-arshad-40531725a/)
-- Muhammad Atif
-- Muhammad Saleem
+
