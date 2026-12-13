@@ -1,5 +1,11 @@
 # Social Media Impact Predictor
 
+**[Try the live demo](https://social-media-impact-amirarshad52.mauvejam4096.chatgpt.site)** · [LinkedIn](https://www.linkedin.com/in/aamir-arshad-40531725a/) · [GitHub repository](https://github.com/amirarshad52/social-media-impact-on-life-predictor)
+
+The public demo runs the saved model in your browser. Form entries stay on your device.
+
+**Windows quick start** — Install Python 3.12 or 3.13 with the Python launcher and Node.js 22 or newer. Double-click **start.bat** in the extracted project folder. The first run needs internet access to install missing dependencies. The launcher builds the frontend and opens the local FastAPI app in your browser. Keep the terminal open during the demo and press Ctrl+C to stop.
+
 A machine learning web app that predicts whether the overall social media impact label for a student profile is **Beneficial**, **Neutral**, or **Negative**. The app combines a scikit-learn model, a FastAPI backend, and a Vite frontend.
 
 | Dataset | App classifier | Held-out accuracy | Held-out macro F1 |
